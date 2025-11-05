@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "Time Tracker Pro",
+  "version": "1.0",
+  "description": "Tracks time spent per website and syncs with backend.",
+  "permissions": [
+    "tabs",
+    "storage",
+    "alarms",
+    "scripting",
+    "activeTab"
+  ],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png"
+    }
+  }
+}

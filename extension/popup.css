@@ -1,0 +1,7 @@
+body { font-family: Arial, sans-serif; width:300px; padding:10px; }
+.container { display:flex; flex-direction:column; gap:8px }
+#list { max-height:240px; overflow:auto }
+.entry { display:flex; justify-content:space-between; padding:6px; border-bottom:1px solid #eee }
+button { padding:6px 8px }
+.server-setup { display:flex; gap:6px; align-items:center }
+input { flex:1; padding:6px }

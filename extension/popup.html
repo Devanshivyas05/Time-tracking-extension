@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Time Tracker</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Time Tracker</h2>
+    <div style="display:flex; gap:8px; align-items:center;">
+      <input id="searchBox" placeholder="Search exact site (e.g. youtube.com)" style="flex:1; padding:6px;" />
+      <button id="searchBtn">Search</button>
+      <button id="clearSearch">Clear</button>
+    </div>
+    <div style="display:flex; gap:8px; margin-top:6px;">
+      <button id="refresh">Refresh</button>
+      <button id="flush">Flush to server</button>
+    </div>
+    <div id="list"></div>
+
+    <hr>
+    <div class="server-setup">
+      <label>Backend URL</label>
+      <input id="backendUrl" placeholder="http://localhost:4000/api">
+      <button id="saveBackend">Save</button>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
